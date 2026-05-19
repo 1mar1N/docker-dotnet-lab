@@ -1,0 +1,14 @@
+C:\Users\HOME\DockerDotNet\HelloDocker\bin\Debug\net10.0\HelloDocker.exe
+C:\Users\HOME\DockerDotNet\HelloDocker\bin\Debug\net10.0\HelloDocker.deps.json
+C:\Users\HOME\DockerDotNet\HelloDocker\bin\Debug\net10.0\HelloDocker.runtimeconfig.json
+C:\Users\HOME\DockerDotNet\HelloDocker\bin\Debug\net10.0\HelloDocker.dll
+C:\Users\HOME\DockerDotNet\HelloDocker\bin\Debug\net10.0\HelloDocker.pdb
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.AssemblyInfoInputs.cache
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.AssemblyInfo.cs
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.csproj.CoreCompileInputs.cache
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.dll
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\refint\HelloDocker.dll
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.pdb
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\HelloDocker.genruntimeconfig.cache
+C:\Users\HOME\DockerDotNet\HelloDocker\obj\Debug\net10.0\ref\HelloDocker.dll
