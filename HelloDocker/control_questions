@@ -1,0 +1,27 @@
+Почему в Dockerfile для консоли используется runtime, а для web — aspnet?
+  Для консольных приложений нужен только .NET Runtime. Он умеет запускать обычные .dll, для ASP.NET Core Web API нужен ASP.NET Runtime Потому что там есть Kestrel, ASP.NET, middleware, web hosting components
+Зачем нужен multi-stage build?
+  Чтобы уменьшить размер итогового образа. В финал не попадают SDK, исходники, временные файлы и образ становится намного меньше.
+Как передать переменную окружения через docker run?
+  docker run -e MY_VAR=value myimage
+Как в Compose передать строку подключения к БД?
+  Через environment 
+  services:
+    api:
+      environment:
+        ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=mydb;Username=postgres;Password=postgres"
+Зачем нужен volume для PostgreSQL?
+  Без volume данные удалятся после удаления контейнера. С volume данные сохраняются между перезапусками.
+Как выполнить команду внутри контейнера (docker exec)?
+  docker exec -it container_name sh
+Зачем в микросервисной архитектуре нужен брокер сообщений?
+  Он позволяет сервисам общаться асинхронно. т.е  сервисы не зависят напрямую друг от друга, сообщения не теряются, лучше отказоустойчивость
+Чем Redis отличается от PostgreSQL?
+  Redis in-memory database, очень быстрый, key-value, обычно для cache, sessions, queues
+  PostgreSQL полноценная реляционная БД, SQL, ACID transactions, хранение постоянных данных
+Как в Docker Compose настроить зависимость запуска?
+  Через depends_on:
+  services:
+    api:
+      depends_on:
+        - postgres
